@@ -1,0 +1,140 @@
+/* dashboard.css */
+
+.dashboard-container {
+    padding: 2rem;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f9fcfd;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.delete-user {
+    background-color: #ffe5e5;
+    border: 1px solid #ff0000;
+    color: #b30000;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.welcome-message {
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.welcome-message span {
+    color: #0ab3af;
+}
+
+.form-section {
+    display: flex;
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.form-card {
+    border: 2px dashed #ccc;
+    border-radius: 10px;
+    padding: 1rem;
+    flex: 1;
+    background-color: #fff;
+}
+
+.form-card input,
+.form-card select {
+    width: 100%;
+    margin-bottom: 1rem;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.form-card button {
+    background-color: #111;
+    color: white;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.section-title {
+    font-size: 1.5rem;
+    margin-top: 2rem;
+}
+
+.budgets {
+    display: flex;
+    gap: 1.5rem;
+    margin: 1rem 0;
+}
+
+.budget-card {
+    border-radius: 10px;
+    padding: 1rem;
+    flex: 1;
+    background-color: #fff;
+    border: 2px solid;
+}
+
+.budget-card.red {
+    border-color: #ff4d4f;
+}
+
+.budget-card.orange {
+    border-color: #ffa940;
+}
+
+.budget-card h3 {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+}
+
+.progress-bar {
+    height: 10px;
+    background-color: #e0e0e0;
+    border-radius: 5px;
+    margin: 0.5rem 0;
+    overflow: hidden;
+}
+
+.progress-bar .fill {
+    height: 100%;
+    background-color: currentColor;
+}
+
+.progress-bar.red .fill {
+    background-color: #ff4d4f;
+}
+
+.progress-bar.orange .fill {
+    background-color: #ffa940;
+}
+
+.view-details {
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+}
+
+.view-details.red {
+    background-color: #ff4d4f;
+}
+
+.view-details.orange {
+    background-color: #ffa940;
+}

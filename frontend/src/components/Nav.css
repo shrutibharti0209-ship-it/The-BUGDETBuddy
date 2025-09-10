@@ -1,0 +1,27 @@
+.context{
+    margin-top: 200px;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+h1{
+    padding: 3px;
+    font-size: 50px;
+}
+
+h4{
+    padding: 3px;
+}
+
+.context input{
+    margin-right: 120PX;
+    margin-top: 25px;
+    padding: 10px 15px;
+}
+
+.context button{
+    margin-right: 120PX;
+    margin-top: 1px;
+    padding: 10px;
+}
